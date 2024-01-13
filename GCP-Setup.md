@@ -38,7 +38,7 @@ Follow these steps to set up you and your partner's GCP project for the class. Y
 
 13. Before moving forward, ensure that you are logged in to your gmail account and not your utexas.edu account when activating the coupon.
 
-THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE AND THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF YOU HAVE ANY QUESTIONS ABOUT THIS, PLEASE STOP AND POST A QUESTION ON ED OR COME TO OFFICE HOURS.
+THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE. THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF YOU HAVE ANY QUESTIONS ABOUT THIS, PLEASE STOP AND POST YOUR QUESTION ON ED OR COME TO OFFICE HOURS.
 
 14. Once you receive your coupon code, log out of your utexas account and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
 
