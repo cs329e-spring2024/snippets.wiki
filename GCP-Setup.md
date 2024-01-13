@@ -44,7 +44,7 @@ THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE AND THE
 
 15. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account will be created.
 
-## Linking your GCP Project to your billing account
+### Linking your GCP Project to your billing account
 
 If you are a new GCP user and have signed up for the free trial, you should skip this section and go directly to step 20. 
 
