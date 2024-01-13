@@ -1,4 +1,4 @@
-Follow these steps to create and set up your GCP project for this class. 
+Follow these steps to set up you and your partner's GCP project for the class. You want to end up with one GCP project per group, which means that only one person per group needs to go through these steps. 
 
 ### Create a GCP project
 
@@ -22,36 +22,50 @@ Follow these steps to create and set up your GCP project for this class.
 
 7. Click on the navigation menu on the top-left corner, select **IAM & admin**, and navigate to the **IAM** menu.
 
-9. Click on **Add** to add the instructor account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
+8. Click on **Add** to add the instructor account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
 
-10. Enter **cs329e.spring2024@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
+9. Enter **cs329e.spring2024@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
 
-11. Repeat steps 9 and 10 with your partner's gmail account to grant them ownership access to your joint GCP project. 
+10. Repeat steps 9 and 10 with your partner's gmail account to grant them ownership access to your joint GCP project. 
 
 ### Request a GCP coupon
 
-12. Retrieve your coupon from this [link](https://vector.my.salesforce-sites.com/GCPEDU?cid=Ib0VeHUmQRGBq%2FwshWWbbdKDn0x6eM90AjP140hWOk8fRpaArtqXwbu0zECrnxuJ/).
+11. Retrieve your coupon from this [link](https://vector.my.salesforce-sites.com/GCPEDU?cid=Ib0VeHUmQRGBq%2FwshWWbbdKDn0x6eM90AjP140hWOk8fRpaArtqXwbu0zECrnxuJ/).
 
-13. After requesting your coupon, you will receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
+12. After requesting your coupon, you will receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
 
-## Activating your coupon
+### Activating your coupon
 
-14. BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
+13. Before moving forward, ensure that you are logged in to your gmail account and not your utexas.edu account when activating the coupon.
 
-THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
+THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE AND THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF YOU HAVE ANY QUESTIONS ABOUT THIS, PLEASE STOP AND POST A QUESTION ON ED OR COME TO OFFICE HOURS.
 
-15. Once you receive your coupon code, log out of your utexas account and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
+14. Once you receive your coupon code, log out of your utexas account and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
 
-16. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named Billing Account for Education will be created.
+15. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account will be created.
+
+## Linking your GCP Project to your billing account
+
+If you are a new GCP user and have signed up for the free trial, you should skip this section and go directly to step 20. 
+
+16. Click on the billing menu
+
+17. Look for My Projects on the Billing dashboard
+
+18. Locate your GCP project and click on the three dots next to it.
+
+19. Select 'Change billing' and choose your billing account from the dropdown and, click on Set Account.
 
 
-### Create billing alert
+### Create a billing alert
 
-17. Click on the navigation menu on the top-left corner, select **Billing**. 
+Create a billing alert so that you get notified when you are running low on credits. When you run out of credits, your group will need to request a coupon.  
 
-18. From the Billing overview page, click on the Budgets & alerts link on the left-hand side of the page. 
+20. Click on the navigation menu on the top-left corner, select **Billing**. 
 
-19. Click on the Create Budget button and fill out the form as follows:
+21. From the Billing overview page, click on the Budgets & alerts link on the left-hand side of the page. 
+
+22. Click on the Create Budget button and fill out the form as follows:
     * Budget name: Free trial budget
     * Time range: monthly
     * Projects: select your project
