@@ -26,19 +26,19 @@ Follow these steps to set up you and your partner's GCP project for the class. Y
 
 9. Enter **cs329e.spring2024@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
 
-10. Repeat steps 9 and 10 with your partner's gmail account to grant them ownership access to your joint GCP project. 
+10. Repeat the previous two steps with your partner's gmail account, so that they can have permissions to your joint GCP project. 
 
-### Request a GCP coupon
+### Requesting a GCP coupon
 
 11. Retrieve your coupon from this [link](https://vector.my.salesforce-sites.com/GCPEDU?cid=Ib0VeHUmQRGBq%2FwshWWbbdKDn0x6eM90AjP140hWOk8fRpaArtqXwbu0zECrnxuJ/).
 
-12. After requesting your coupon, you will receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
+12. After submitting the form, you should receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
 
 ### Activating your coupon
 
-13. Before moving forward, ensure that you are logged in to your gmail account and not your utexas.edu account when activating the coupon.
+13. Before moving forward, please ensure that you are logged in to your gmail account and not your utexas.edu account.
 
-THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE. THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF YOU HAVE ANY QUESTIONS ABOUT THIS, PLEASE STOP AND POST YOUR QUESTION ON ED OR COME TO OFFICE HOURS.
+THE UTEXAS.EDU ACCOUNT IS ONLY TO BE USED FOR RETRIEVING YOUR COUPON CODE. THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF YOU HAVE ANY QUESTIONS ABOUT THIS, PLEASE STOP HERE AND POST YOUR QUESTION ON ED OR COME TO OFFICE HOURS.
 
 14. Once you receive your coupon code, log out of your utexas account and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
 
