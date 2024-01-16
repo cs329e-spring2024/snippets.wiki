@@ -4,7 +4,7 @@ Follow these steps to set up you and your partner's GCP project for the class. Y
 
 1. Go to the [GCP Console](https://console.cloud.google.com) and log in using your gmail account (not your utexas account). If you do not have a gmail account, please create one now before proceeding.
 
-2. Once logged in, if you have never used Google Cloud Platform before, you will see the following: Click on **Try for Free**. (GCP gives you $300 initially as a free trial, which is for your personal use. If you have used GCP before, you won't see this free trial option, skip to step 4. 
+2. Once logged in, if you have never used Google Cloud Platform before, you will see the following: Click on **Try for Free**. GCP gives you $300 initially as a free trial, which is for your personal use. If you have used GCP before, you won't see this free trial option and you can skip to step 4. 
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Google%20Try%20for%20Free.PNG)
 
